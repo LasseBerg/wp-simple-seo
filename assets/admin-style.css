@@ -1,0 +1,148 @@
+/* AI SEO Meta Generator - Admin Styles */
+
+.ai-seo-meta-settings {
+  max-width: 1200px;
+}
+
+.ai-seo-meta-settings .nav-tab-wrapper {
+  margin-bottom: 20px;
+}
+
+.ai-seo-settings-section {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ccd0d4;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.ai-seo-settings-section h2 {
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.ai-seo-settings-section .description {
+  color: #646970;
+  font-size: 13px;
+}
+
+/* Badge for coming soon features */
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #f0f0f1;
+  color: #646970;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 3px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* Help box */
+.ai-seo-help-box {
+  background: #f9f9f9;
+  border-left: 4px solid #2271b1;
+  padding: 15px 20px;
+  margin-top: 20px;
+}
+
+.ai-seo-help-box h3 {
+  margin-top: 0;
+  color: #2271b1;
+}
+
+.ai-seo-help-box ul {
+  margin: 10px 0;
+}
+
+.ai-seo-help-box li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* Status indicators */
+.status-indicator {
+  font-size: 20px;
+  line-height: 1;
+  display: inline-block;
+}
+
+.status-indicator.status-green {
+  color: #00a32a;
+}
+
+.status-indicator.status-yellow {
+  color: #dba617;
+}
+
+.status-indicator.status-red {
+  color: #d63638;
+}
+
+.status-indicator.status-blue {
+  color: #2271b1;
+}
+
+/* Preview table styles */
+.column-status {
+  text-align: center;
+}
+
+.meta-content {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 5px;
+  word-wrap: break-word;
+  white-space: normal;
+  max-width: 100%;
+}
+
+.meta-length {
+  font-size: 11px;
+  color: #646970;
+}
+
+.meta-length.good {
+  color: #00a32a;
+  font-weight: 600;
+}
+
+.meta-length.warning {
+  color: #dba617;
+}
+
+.keywords-list {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Stats */
+.ai-seo-stats {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.ai-seo-stats h3 {
+  margin-top: 0;
+}
+
+.ai-seo-stats p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+  .ai-seo-meta-settings {
+    margin-right: 10px;
+  }
+
+  .ai-seo-settings-section {
+    padding: 15px;
+  }
+}

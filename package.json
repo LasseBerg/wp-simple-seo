@@ -1,0 +1,29 @@
+{
+  "name": "ai-seo-meta-generator",
+  "version": "1.0.0",
+  "description": "AI-powered SEO meta generator for WordPress",
+  "scripts": {
+    "build": "wp-scripts build src/editor.js --output-path=build",
+    "start": "wp-scripts start src/editor.js --output-path=build"
+  },
+  "keywords": [
+    "wordpress",
+    "seo",
+    "ai",
+    "meta-tags"
+  ],
+  "author": "Your Name",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "@wordpress/scripts": "^27.0.0"
+  },
+  "dependencies": {
+    "@wordpress/api-fetch": "^7.0.0",
+    "@wordpress/components": "^28.0.0",
+    "@wordpress/data": "^10.0.0",
+    "@wordpress/edit-post": "^8.0.0",
+    "@wordpress/element": "^6.0.0",
+    "@wordpress/i18n": "^5.0.0",
+    "@wordpress/plugins": "^7.0.0"
+  }
+}

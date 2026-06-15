@@ -1,0 +1,209 @@
+/* AI SEO Meta Generator - Editor Styles */
+
+.ai-seo-meta-panel {
+  padding: 16px;
+}
+
+.ai-seo-meta-section {
+  margin-bottom: 24px;
+}
+
+.ai-seo-meta-section:last-child {
+  margin-bottom: 0;
+}
+
+.ai-seo-meta-section h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e1e1e;
+}
+
+.ai-seo-field {
+  margin-bottom: 16px;
+}
+
+.ai-seo-field:last-child {
+  margin-bottom: 0;
+}
+
+.ai-seo-field label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e1e1e;
+}
+
+.ai-seo-field .value {
+  display: block;
+  padding: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #1e1e1e;
+  word-wrap: break-word;
+}
+
+.ai-seo-field .value.empty {
+  color: #757575;
+  font-style: italic;
+}
+
+.ai-seo-field .char-count {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #757575;
+}
+
+.ai-seo-field .char-count.good {
+  color: #00a32a;
+  font-weight: 600;
+}
+
+.ai-seo-field .char-count.warning {
+  color: #dba617;
+  font-weight: 600;
+}
+
+.ai-seo-field .char-count.error {
+  color: #d63638;
+  font-weight: 600;
+}
+
+.ai-seo-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.ai-seo-keyword {
+  padding: 4px 8px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  font-size: 11px;
+  color: #1e1e1e;
+}
+
+.ai-seo-status {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.ai-seo-status.status-blue {
+  background: #e7f5fe;
+  border-left: 4px solid #2271b1;
+}
+
+.ai-seo-status.status-green {
+  background: #edfaef;
+  border-left: 4px solid #00a32a;
+}
+
+.ai-seo-status-icon {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.ai-seo-status-text {
+  font-size: 13px;
+  color: #1e1e1e;
+  flex: 1;
+}
+
+.ai-seo-generate-button {
+  width: 100%;
+}
+
+.ai-seo-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.ai-seo-loading .components-spinner {
+  margin-right: 8px;
+}
+
+.ai-seo-error {
+  padding: 12px;
+  background: #f7e6e6;
+  border-left: 4px solid #d63638;
+  border-radius: 4px;
+  color: #d63638;
+  font-size: 13px;
+  margin-top: 16px;
+}
+
+.ai-seo-not-available {
+  padding: 16px;
+  background: #fef8e6;
+  border-left: 4px solid #dba617;
+  border-radius: 4px;
+}
+
+/* Character count styling in help text */
+.components-base-control__help .char-count {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.components-base-control__help .char-count.good {
+  color: #00a32a;
+}
+
+.components-base-control__help .char-count.warning {
+  color: #dba617;
+}
+
+.components-base-control__help .char-count.error {
+  color: #d63638;
+}
+
+/* Notice styling */
+.ai-seo-notice {
+  font-size: 12px;
+}
+
+.ai-seo-notice a {
+  color: #2271b1;
+  text-decoration: none;
+}
+
+.ai-seo-notice a:hover {
+  text-decoration: underline;
+}
+
+/* FormTokenField styling for keywords */
+.ai-seo-meta-section .components-form-token-field {
+  margin-top: 0;
+}
+
+.ai-seo-meta-section .components-form-token-field__input-container {
+  border-color: #949494;
+  border-radius: 2px;
+}
+
+.ai-seo-meta-section .components-form-token-field__input-container:focus-within {
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+}
+  font-size: 13px;
+}
+
+.ai-seo-not-available p {
+  margin: 0 0 8px;
+}
+
+.ai-seo-not-available p:last-child {
+  margin-bottom: 0;
+}

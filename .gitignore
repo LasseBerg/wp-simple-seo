@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Build artifacts (keep build/ for distribution)
+# Uncomment to exclude build files if you want users to build locally
+# build/
+
+# npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# WordPress
+wp-config.php
+.htaccess
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
